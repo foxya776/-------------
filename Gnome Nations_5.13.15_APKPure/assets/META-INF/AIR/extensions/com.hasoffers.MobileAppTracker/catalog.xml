@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding ="utf-8"?>
+<swc xmlns="http://www.adobe.com/flash/swccatalog/9">
+  <versions>
+    <swc version="1.2" />
+    <flex version="4.12.0" build="20140303" minimumSupportedVersion="3.0.0" />
+  </versions>
+  <features>
+    <feature-script-deps />
+    <feature-files />
+  </features>
+  <libraries>
+    <library path="library.swf">
+      <script name="com/hasoffers/nativeExtensions/NativeMethods" mod="1408122111000" signatureChecksum="194901378" >
+        <def id="com.hasoffers.nativeExtensions:NativeMethods" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="Object" type="i" /> 
+      </script>
+      <script name="com/hasoffers/nativeExtensions/MobileAppTracker" mod="1408122111000" signatureChecksum="885369071" >
+        <def id="com.hasoffers.nativeExtensions:MobileAppTracker" /> 
+        <dep id="com.hasoffers.nativeExtensions:SingletonEnforcer" type="e" /> 
+        <dep id="trace" type="e" /> 
+        <dep id="flash.events:StatusEvent" type="e" /> 
+        <dep id="flash.external:ExtensionContext" type="e" /> 
+        <dep id="Error" type="e" /> 
+        <dep id="com.hasoffers.nativeExtensions:NativeMethods" type="e" /> 
+        <dep id="com.hasoffers.nativeExtensions:SingletonEnforcer" type="s" /> 
+        <dep id="flash.events:StatusEvent" type="s" /> 
+        <dep id="flash.external:ExtensionContext" type="s" /> 
+        <dep id="flash.utils:Dictionary" type="s" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="flash.events:EventDispatcher" type="i" /> 
+      </script>
+      <script name="_e75ad8f7c1f0ebd93d4b051855512821ae8db167aaa150576d413b43f224c556_flash_display_Sprite" mod="1408122165994" signatureChecksum="510032307" >
+        <def id="_e75ad8f7c1f0ebd93d4b051855512821ae8db167aaa150576d413b43f224c556_flash_display_Sprite" /> 
+        <dep id="flash.system:Security" type="e" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="flash.display:Sprite" type="i" /> 
+      </script>
+      <script name="com/hasoffers/nativeExtensions/SingletonEnforcer" mod="1396569119000" signatureChecksum="2595236680" >
+        <def id="com.hasoffers.nativeExtensions:SingletonEnforcer" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="Object" type="i" /> 
+      </script>
+      <digests>
+        <digest type="SHA-256" signed="false" value="5358aafdae410b132945c32be8a30bb69efa9aecbd302ca7d8e78109caf66da5"   />
+      </digests>
+    </library>
+  </libraries>
+  <files>
+  </files>
+</swc>

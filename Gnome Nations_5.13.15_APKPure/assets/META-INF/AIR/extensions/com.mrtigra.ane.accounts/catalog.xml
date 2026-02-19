@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding ="utf-8"?>
+<swc xmlns="http://www.adobe.com/flash/swccatalog/9">
+  <versions>
+    <swc version="1.2" />
+    <flex version="4.12.0" build="20140303" minimumSupportedVersion="3.0.0" />
+  </versions>
+  <features>
+    <feature-script-deps />
+    <feature-files />
+  </features>
+  <libraries>
+    <library path="library.swf">
+      <script name="com/mrtigra/ane/accounts/AccountsExtensions" mod="1399375626000" signatureChecksum="2227223327" >
+        <def id="com.mrtigra.ane.accounts:AccountsExtensions" /> 
+        <dep id="flash.events:StatusEvent" type="s" /> 
+        <dep id="flash.external:ExtensionContext" type="s" /> 
+        <dep id="com.mrtigra.ane.accounts:AccountsExtensionEvent" type="e" /> 
+        <dep id="flash.system:Capabilities" type="e" /> 
+        <dep id="trace" type="e" /> 
+        <dep id="flash.events:StatusEvent" type="e" /> 
+        <dep id="flash.external:ExtensionContext" type="e" /> 
+        <dep id="flash.events:EventDispatcher" type="i" /> 
+        <dep id="AS3" type="n" /> 
+      </script>
+      <script name="com/mrtigra/ane/accounts/AccountsExtensionEvent" mod="1398065373000" signatureChecksum="4278815758" >
+        <def id="com.mrtigra.ane.accounts:AccountsExtensionEvent" /> 
+        <dep id="flash.events:StatusEvent" type="i" /> 
+        <dep id="AS3" type="n" /> 
+      </script>
+      <script name="_c8154f6620772ea9284d18e6a7a1746e5085be9fab1dcbe3b23111ef5fa42f2c_flash_display_Sprite" mod="1404895066906" signatureChecksum="2612427493" >
+        <def id="_c8154f6620772ea9284d18e6a7a1746e5085be9fab1dcbe3b23111ef5fa42f2c_flash_display_Sprite" /> 
+        <dep id="flash.system:Security" type="e" /> 
+        <dep id="flash.display:Sprite" type="i" /> 
+        <dep id="AS3" type="n" /> 
+      </script>
+      <digests>
+        <digest type="SHA-256" signed="false" value="7134fa075b45ba153bd797286272aecc2d3a4dcf76884b2a5772118db88a8940"   />
+      </digests>
+    </library>
+  </libraries>
+  <files>
+  </files>
+</swc>

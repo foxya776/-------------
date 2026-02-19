@@ -1,0 +1,1359 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android)
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/e
+ xtension.xml
+SHA1-Digest: YeFrl0hFrVE0ppOMJLAj8Z5o46s=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_disabled_light.9.png
+SHA1-Digest: Jl9mXYfa9GrGcRgNUAUtuE8TqyE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-sr/strings.xml
+SHA1-Digest: 0+OGEoEWsVjZFJcLHC4RIpv2/Zg=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: zXl4gOYVm22pGbkGC4i82wLIMyg=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_disabled_dark.9.png
+SHA1-Digest: Ot17Wwxj0OhDwMiGTQ4nu1DkcYo=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-en-rIN/strings.xml
+SHA1-Digest: BqCLdg+/1M39rHn7SdvF905BRvI=
+
+Name: assets/META-INF/AIR/extensions/com.mrtigra.ane.accounts/META-INF
+ /ANE/extension.xml
+SHA1-Digest: NSGFx4oUxDOgF/2kSow6a3ANaC8=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: sa6MQEFa8whxq6hug+zvczJa8Ss=
+
+Name: assets/META-INF/AIR/extensions/eu.alebianco.air.extensions.analy
+ tics.NativeGATracker/library.swf
+SHA1-Digest: wRuo7WimoneAS2LMYbH1o1Wyvpw=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: UUeGKfmWgJl/rutroPXP57LpkoU=
+
+Name: res/drawable-mdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: HHc+sqWu5XtWgMQhN1F5cAwzeew=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: dAIabshO7sf8DA0quqZILhJ5V4A=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_focus_dark.9.png
+SHA1-Digest: qRqIRTsDzqR7vPe2RVvpy3VP+zc=
+
+Name: assets/META-INF/AIR/extensions/eu.alebianco.air.extensions.analy
+ tics.NativeGATracker/META-INF/ANE/Android-ARM/library.swf
+SHA1-Digest: duDCRw7UAZlrxzR8+Boy70QrEJg=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_disabled_dark.9.png
+SHA1-Digest: 1pdTgb88Vv3Ei1fEGZc4avxOyi0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/ic_plusone_medium
+ _off_client.png
+SHA1-Digest: NlwS9mUcZVm81uqxcRAKuWudIh4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_disabled_focus_dark.9.png
+SHA1-Digest: hp0bUEuRPx1AeyWxqsvV5oIIrns=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: vgTn+pEQhSLa5buaCqjDd3w3UWU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_pressed_dark.9.png
+SHA1-Digest: WIm8+o8K96YwtMDMbxCVGoocpdY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/ic_plusone_tall_off
+ _client.png
+SHA1-Digest: oGVyVWsOJrUvax9mAOklumIPfG4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_normal_dark.9.png
+SHA1-Digest: b3TWWLb0MKN0byp74SRI8ueeMMU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_normal_dark.9.png
+SHA1-Digest: GtY310oqn4yeDRLwuIknO6VIG6M=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: bENWi8ZugwD88Ech+3ZELNcC/Kw=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-am/strings.xml
+SHA1-Digest: GLdNjewZfJ9FENxj+vYJzG2hsWA=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: UUeGKfmWgJl/rutroPXP57LpkoU=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: IXqmYG4624bef7DnPxFG+Uwx1ak=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-mn-rMN/strings.xml
+SHA1-Digest: pgmbQFBD2NYF/+QAfCvt8bBKfsY=
+
+Name: res/raw/icon.jpg
+SHA1-Digest: 7g9A72BHtvf1hEWBNZiKzoe56gw=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: 3+x2t/WZmDnWpRsGihxGb1wjfKk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/ic_plusone_medium_o
+ ff_client.png
+SHA1-Digest: w04HLvtzC1PStfzrQUfD98U8NhA=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_pressed_light.9.png
+SHA1-Digest: s6HWMKu9XkYse//vWJB3jdlURMY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/platform.xml
+SHA1-Digest: tPkggk2zF7BDpUj0ioQkismPnnM=
+
+Name: res/drawable-xhdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: znT4P8AI3xcWsBof3ElTFY2hDrk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.MobileAppTracker/ME
+ TA-INF/ANE/extension.xml
+SHA1-Digest: hQWltaljctjBuWXlJXECUpMOaYU=
+
+Name: res/drawable-xxhdpi/ic_plusone_small_off_client.png
+SHA1-Digest: QITJ8CHL6O6NtaNSW5zIXy1Z3PY=
+
+Name: lib/armeabi-v7a/libstlport_shared.so
+SHA1-Digest: Hn8JAWcqVq0cTbkvFmVt2JLFmlw=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_focus_light.
+ 9.png
+SHA1-Digest: AhN8QSMQGVEiuDPw+ArDAL+kX1o=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable/common_signin_btn_icon_l
+ ight.xml
+SHA1-Digest: TsEwJvLeFwZYx8A1QXQtLzz0eug=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: ox+dpz35Obt4x0bfiE1AVRokddo=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.KeyboardSize/libr
+ ary.swf
+SHA1-Digest: ulBYNb5Fube/RgajU0K2+hPMo4w=
+
+Name: res/drawable/common_signin_btn_text_light.xml
+SHA1-Digest: 3vOjkjxUSUEzE5vCikb3jRVEq80=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.EasyP
+ ush/docs/com.milkmangames.nativeextensions.xml
+SHA1-Digest: 4aJbGpIqPPyBUUSANMKuMNEX0sE=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: vGictS/UYFmX8tbz7DG/BKWlA1A=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: 5yTFZLZtCPpeiVFtQvpG2K4xDdE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_pressed_light.9.png
+SHA1-Digest: inbYf6uocfbvF1iKQHEbwEDNEjU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_pressed_light.9.png
+SHA1-Digest: ebfJipKWRZOG21PrzwGId+89RFQ=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_normal_light.9.png
+SHA1-Digest: L3gxFF836smtZsdWuUaTktnGhZw=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-lt/strings.xml
+SHA1-Digest: dk/rrazPAN5EwKs9hicpY5bj+Qo=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: 1nB29gilkMG21U2c1UzWz5vtjpc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ca/strings.xml
+SHA1-Digest: ksoBJxqgXooZXvQVgd6Kk9oYpwI=
+
+Name: res/drawable-xhdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: NEAofQuoLcRt99gbmL+/kRTDnUE=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_focus_light.9
+ .png
+SHA1-Digest: 5te3wznPBVYtZMjVj49FYN5YlRA=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: ppRAUb4e8AfMY+hiTgUxYeX8bDw=
+
+Name: res/drawable-hdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: 3M2Hwey0trjQpX8kpVoQgSeehjY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ja/strings.xml
+SHA1-Digest: UIVAHRTaIqh1GTd6O5WSScyB7tk=
+
+Name: res/drawable-mdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: CFcKGCNCXdElgRyG3GU1cR7Lpck=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_focus_light.9.png
+SHA1-Digest: g3AzwWiuuRSfsIHT0PkU1D6vRRE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_normal_light.9.png
+SHA1-Digest: 3kdCR9WTZcOc4JxNXPqGjvDUNfE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-sw/strings.xml
+SHA1-Digest: XHrzf4h7mvkp/2buk5ZarIevK04=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-hu/strings.xml
+SHA1-Digest: Wy4S2TJyQ3pajw1Wxmt7ScfrnYc=
+
+Name: res/drawable-xxhdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: 5jta9QUYJ9k9tMHwzhYqoefVy+o=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/ic_plusone_tall_off
+ _client.png
+SHA1-Digest: GpMPREi+BicZSyfgUuJhuK/LKYg=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.KeyboardSize/META
+ -INF/ANE/extension.xml
+SHA1-Digest: Q4rn8mCYkM1c5KKPqUVtUL6ZpDQ=
+
+Name: assets/META-INF/AIR/extensions/com.mrtigra.ane.accounts/META-INF
+ /ANE/Android-ARM/library.swf
+SHA1-Digest: tCxLPnnHyL3KDvnjiLDn/7NW4Y4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values/ads_attrs.xml
+SHA1-Digest: 26KxsqqLZn9a41PeMbvL2mXCyZw=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_normal_light.9.png
+SHA1-Digest: 01pzNafurEJq5JTe+vi5pwIpZKA=
+
+Name: res/color/common_signin_btn_text_dark.xml
+SHA1-Digest: BaNQKLTExlr7d1i5w11FKzRyyx8=
+
+Name: res/drawable-hdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: cyroPBwNNxlz5xXq1uSZsOxhnH0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_pressed_light.9.png
+SHA1-Digest: pVQkpdjmxZtJ+0UOUOswE+xkMEI=
+
+Name: res/drawable-xxhdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: GsuPJv1dNcolfrnKEL4GX2NHRmk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_disabled_focus_light.9.png
+SHA1-Digest: gJh+u557DT1JiSzDrPfimnZBVwU=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: qeM5rd2iODmcmiwbxvt0gCvbkog=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ru/strings.xml
+SHA1-Digest: +bVfJMUoVXIzWTqFJB43q0hJJew=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_normal_light.9.png
+SHA1-Digest: QxOh1ej1/csemV2TD278sEt2klk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-es-rUS/strings.xml
+SHA1-Digest: DZoUBipn6T/9YiBL9IfGzSdDb+8=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: oslddavjaxT0f8U4Mn8PG9Z+jNM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_normal_dark.9.png
+SHA1-Digest: KCydgjqNEyLTSyFqQ8E8n93dw8Q=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_pressed_light.9.png
+SHA1-Digest: WihlvyDiBLmhQYpcATtmXAjtKO0=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: dV3F0Sz7MxTs+Trhe4uXp7Q7aSs=
+
+Name: res/drawable-hdpi/ic_plusone_small_off_client.png
+SHA1-Digest: MDqgTVve/ECWdg1RF1Xo/IJ49zo=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/ic_plusone_standa
+ rd_off_client.png
+SHA1-Digest: 28GhcGzFDAWaAqe55lRuwiSz6H4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_disabled_light.9.png
+SHA1-Digest: 9Dyo4W1dMa+O0AfTDk4d2pJT8eo=
+
+Name: res/drawable-xhdpi/ic_plusone_small_off_client.png
+SHA1-Digest: LtV8CfoAmgWuTGWNZXeWeNDR1hY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_pressed_light.9.png
+SHA1-Digest: FFQIjfdXmj3OFAEJLdBlWXlPCe8=
+
+Name: assets/MCLoader.swf
+SHA1-Digest: U6PFwW+DI4fs2wQ7NH4EiKa77mM=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: THnQ9r/oTuPB60ajOYXvK1GrUsE=
+
+Name: assets/META-INF/AIR/application.xml
+SHA1-Digest: DggmmvQXYdCC0i6FCcEsXskxPyM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_disabled_dark.9.png
+SHA1-Digest: NR4VPCBhz5pblhqCam5flcyc+5U=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_disabled_focus_dark.9.png
+SHA1-Digest: 3Qb3Dqr5JAgwbEAW6M7aOf3umBE=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: UbXqMwM30HBljuHn+la04UPzB1Y=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.Andro
+ idIAB/docs/com.milkmangames.nativeextensions.android.events.xml
+SHA1-Digest: 6T2XF4N+Txshh6pZ9ZzCETPnQV4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/ic_plusone_tall_o
+ ff_client.png
+SHA1-Digest: mC59ZHAxM6l8IGJw7/VTmoxt79s=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-lo-rLA/strings.xml
+SHA1-Digest: WsA0y7AnKMkqRMbnbxzpXNvqVaY=
+
+Name: res/raw/rgba8888
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-zh-rCN/strings.xml
+SHA1-Digest: CEZFMKxWaw3JAE1JhHXLdjV8dpE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/ic_plusone_small_of
+ f_client.png
+SHA1-Digest: FHjG54/OyhUBHiuhksxry0HNFT8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable/common_signin_btn_text_d
+ ark.xml
+SHA1-Digest: GXrXWJUPbm4jeAEM73LJZ5Uhe0U=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_disabled_light.9.png
+SHA1-Digest: dneJL/KvvpQbWri3U2qKm4J3xoA=
+
+Name: res/drawable-mdpi/icon.png
+SHA1-Digest: Noqt6SYTZKVgbouoJiX7s9YAkek=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-zu/strings.xml
+SHA1-Digest: 2EAqWPO714B0bpaJrf4x/u3Lvck=
+
+Name: res/layout/expandable_multiple_chooser_row.xml
+SHA1-Digest: w9G4FIiXHaIRlNGkYBhO+uImafM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_normal_light.9.png
+SHA1-Digest: c9+ayODgpxL/lgwR/VcRi87vC50=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_disabled_dark.9.png
+SHA1-Digest: 9Dyo4W1dMa+O0AfTDk4d2pJT8eo=
+
+Name: res/drawable-mdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: MQsj73rqoxGdFvNYEPkKJZPqXBU=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: KUWcrP9v7FORu4ojRjzVSn0JZio=
+
+Name: res/drawable-xxxhdpi/icon.png
+SHA1-Digest: jSphURnSmfiGAe0Q9XrLWGAS5E0=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_focus_dark.9.
+ png
+SHA1-Digest: 5te3wznPBVYtZMjVj49FYN5YlRA=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_focus_light.9.png
+SHA1-Digest: NfjAip806fC+PaiA0TwVI3kdqBg=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_disabled_dark.9.png
+SHA1-Digest: Jl9mXYfa9GrGcRgNUAUtuE8TqyE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-el/strings.xml
+SHA1-Digest: kfWXE2K+JQEcgWs3Bsg+loyhQAA=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: 29jlpwaYo8yADFvg53lRNdVbvt0=
+
+Name: assets/adobeair.vch
+SHA1-Digest: H2dxb5cLvSMd46oWlmOQoEaIRsY=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: 2Zfa+F80lrkHKDHQCM2OErZr3Cg=
+
+Name: res/drawable-xxhdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: nnQrYOSge8+DJ/aZ1dVTUztprv8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-tr/strings.xml
+SHA1-Digest: AJ6QJ18KSD7+2R62H2h7zrqp89U=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values/strings.xml
+SHA1-Digest: r0l84aMNMqqRvvDM8neoR2C05Gc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-fa/strings.xml
+SHA1-Digest: K1TwW2jXNLdiLS3fSOsBbtXcPE8=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: WqQF3y/vDvl0c3tlpCQMUlAGR90=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.ane.AirDeviceId/c
+ atalog.xml
+SHA1-Digest: s8qSrmAPill2SW07SBM0JMw1qAc=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_focus_dark.9
+ .png
+SHA1-Digest: AhN8QSMQGVEiuDPw+ArDAL+kX1o=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: uRAyDpH07H9tazGPj+pquxEo+4U=
+
+Name: res/drawable-xhdpi/ouya_icon.png
+SHA1-Digest: jSphURnSmfiGAe0Q9XrLWGAS5E0=
+
+Name: res/drawable-hdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: NHqkBfIL0tvXQGsGHO91mUCAPyI=
+
+Name: res/drawable/common_signin_btn_icon_dark.xml
+SHA1-Digest: CkPf9359lvqfmhBNeVZCM/EdcPA=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: 1nB29gilkMG21U2c1UzWz5vtjpc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-nb/strings.xml
+SHA1-Digest: DzFgg7KLC1E176ChHAMXvej/haY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_disabled_focus_dark.9.png
+SHA1-Digest: uxYSZM2IQVNIL6vKdHiiYaWTmC0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_disabled_light.9.png
+SHA1-Digest: Ot17Wwxj0OhDwMiGTQ4nu1DkcYo=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/ic_plusone_tall_of
+ f_client.png
+SHA1-Digest: cBMZ9JnSbJPtdNMORgKpSSXkBxk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_disabled_focus_dark.9.png
+SHA1-Digest: SwiWWZpxeqk1DsQXhin//+JtmY0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/ic_plusone_small_of
+ f_client.png
+SHA1-Digest: ChuEyIC2DH09QNI/oX6XtODPrkU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_pressed_dark.9.png
+SHA1-Digest: z1C3AiJK0W2XkBN23bgza6OnG5c=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_disabled_light.9.png
+SHA1-Digest: 1pdTgb88Vv3Ei1fEGZc4avxOyi0=
+
+Name: res/drawable-mdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: VSw7l3gn6Xmrfp6USiW4t6QJmPw=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: Bdyi8PRk2107rc0T/q6Ek8orFjU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_normal_light.9.png
+SHA1-Digest: r6RqQ6JJknw5S/PNosschDebrAM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ro/strings.xml
+SHA1-Digest: NpqPDsmiAbt2bmcrySzEmZJNyV4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-de/strings.xml
+SHA1-Digest: jnXKzWAAjM7yXJ4ghsTd0mXaIG4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_disabled_focus_light.9.png
+SHA1-Digest: 92NXSk6MOuFj5iuTDrsNZtfasd8=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: DS5PrTsz70UomI8fFnGBLzl5gOc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_disabled_focus_light.9.png
+SHA1-Digest: SwiWWZpxeqk1DsQXhin//+JtmY0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/library.swf
+SHA1-Digest: CDja7y+X7IJxLJecybGrmr0IJ2s=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_normal_light.9.png
+SHA1-Digest: 3Ycy+ftDR31dkKg+bnKztAwBdf4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-fi/strings.xml
+SHA1-Digest: uKZQLClTmF2lDT9s2PQRwXkDc1I=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_pressed_light.9.png
+SHA1-Digest: qVm7msUFIk+pUG2NH6IObH+AVnk=
+
+Name: res/drawable-hdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: mKmFlpzPqO2eN1UQWWTrY/HvgmA=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_normal_dark.9.png
+SHA1-Digest: k5HlTEofkY6Syhg5IVQkAiUbf3k=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_i
+ con_focus_dark.9.png
+SHA1-Digest: E/g6v20NOc0t6vszGumj2gSQEV4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ar/strings.xml
+SHA1-Digest: gmz0Jamzno1UHWr4Vy14L3n8Dl4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-km-rKH/strings.xml
+SHA1-Digest: tZDjBVV5xETweOY67NNQUN/XNHM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_disabled_light.9.png
+SHA1-Digest: NR4VPCBhz5pblhqCam5flcyc+5U=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.AirNetworkInfo/ME
+ TA-INF/ANE/Android-ARM/library.swf
+SHA1-Digest: zsIODJuNV29zP8g1C0uLUDtbUxQ=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: +YXDOKcowsglHKYLvgWRriKCdQI=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-zh-rHK/strings.xml
+SHA1-Digest: ZO37aywZUB2hSpaUJS6Q92UgFc4=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: EJ6Vqirv8VvnXRyLmOrbw9Y/8Oc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_disabled_dark.9.png
+SHA1-Digest: JifSXGfFbvkdyHI11+pBw7KpSl8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-iw/strings.xml
+SHA1-Digest: JBMq+51+JXu2YHy0G4agrnv6Q08=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.AirNetworkInfo/ME
+ TA-INF/ANE/extension.xml
+SHA1-Digest: dJLEkam6A2qgqJj8PqY5Ta4nEyI=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_focus_dark.9.png
+SHA1-Digest: PkdWUDA2wUSXY3g+R851sG3agu8=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.Andro
+ idIAB/docs/packages.dita
+SHA1-Digest: jIxCcBjTpBYYC3FNVYHrltwoZl8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/library.swf
+SHA1-Digest: CDja7y+X7IJxLJecybGrmr0IJ2s=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-af/strings.xml
+SHA1-Digest: V/cXtPEbNbu7+GAxI0z0GbhcJps=
+
+Name: res/drawable/air_72px_mobile_eula.png
+SHA1-Digest: 6eX1WzhcZDSgS30DdiYKnHz0h1w=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: ZDogSdlgVekmFIAbKguvig7+XGg=
+
+Name: lib/armeabi-v7a/libstagefright_froyo.so
+SHA1-Digest: EUXLvjWSqWdOtEeNogZ6B3XXEO0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_disabled_focus_light.9.png
+SHA1-Digest: TA6Qw5ymd77BwE/tztkg7zZxx3o=
+
+Name: res/drawable/mp_warning_32x32_n.png
+SHA1-Digest: eCFwTk+zmvIeM+w4WQEnsknkfNI=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_disabled_focus_dark.9.png
+SHA1-Digest: TA6Qw5ymd77BwE/tztkg7zZxx3o=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_normal_dark.9.png
+SHA1-Digest: e/ADI5/zipsdcD9FOOaSPTTXtIg=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: AyIFWc7rgcukbVJECp57ORaYdmE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_focus_dark.9.png
+SHA1-Digest: R3nje65N/ztUjRmH6nck6xz7K/I=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_pressed_light.9.png
+SHA1-Digest: TTNyOMPEkdWBPF74F+SobT/CwPU=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: he0SlIYzLlZChBg6d38hheLzBns=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-lv/strings.xml
+SHA1-Digest: YiqSaTF1cwH2Or4vYy2pwBQ2hDs=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_disabled_focus_dark.9.png
+SHA1-Digest: 92NXSk6MOuFj5iuTDrsNZtfasd8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_focus_dark.9.png
+SHA1-Digest: cchE5V8rtNsVP0D2plNYEFbfNDA=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-hr/strings.xml
+SHA1-Digest: ZJ0hJLS1+eyzn8ElOhB0C9wNKEk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-et-rEE/strings.xml
+SHA1-Digest: f8yorbWLyNAB8BUNd2qFknaXW4Y=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.EasyP
+ ush/docs/packages.dita
+SHA1-Digest: N+XK+GZbaDfQkX2PTisem08NDQ0=
+
+Name: lib/armeabi-v7a/libstagefright_honeycomb.so
+SHA1-Digest: qPns6HP60VRhSzOQHoV2FXg2q/A=
+
+Name: assets/icons/mc/icon96.png
+SHA1-Digest: jSphURnSmfiGAe0Q9XrLWGAS5E0=
+
+Name: res/drawable-mdpi/ic_plusone_small_off_client.png
+SHA1-Digest: lOwgiwPxI8R2+0EZBBOzp3VD+bg=
+
+Name: res/drawable-mdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: dF5oQhWFz2szuye4UCQeGH4CFRk=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.KeyboardSize/META
+ -INF/ANE/Android-ARM/library.swf
+SHA1-Digest: ulBYNb5Fube/RgajU0K2+hPMo4w=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable/common_signin_btn_text_l
+ ight.xml
+SHA1-Digest: Li+aAUoVtqAmeSCsRqElRj1OKrw=
+
+Name: lib/armeabi-v7a/libCore.so
+SHA1-Digest: 9PHYkfpwCNcZRJkcwblAZ36v1dc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/ic_plusone_standard
+ _off_client.png
+SHA1-Digest: Fe0qXsLnKmRuXr55o2I71HHO7u8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable/common_signin_btn_icon_d
+ ark.xml
+SHA1-Digest: D5O/4b6Y4bPMGOpGWR5J6/FPXOE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_focus_dark.9.png
+SHA1-Digest: C9YE+rfZ42RhcmIsv0xb2Ipmt7Y=
+
+Name: assets/icons/mc/icon36.png
+SHA1-Digest: phhFIB3lciwN3pZ+yK43WwNyLSY=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.Andro
+ idIAB/META-INF/ANE/Android-ARM/library.swf
+SHA1-Digest: at4b1is32NtvcaED5JisDubfa0o=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/ic_plusone_standar
+ d_off_client.png
+SHA1-Digest: G0fSJgTh3WhtiDhgqFwPVF7+OZk=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: YmWnuLFTsxsuwRBtvQiQ6Y6KnsI=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_focus_light.9.
+ png
+SHA1-Digest: 29jlpwaYo8yADFvg53lRNdVbvt0=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: xU1/PAMBwttiSnTFn14OqOMMcm0=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: AvIKUupgrO+uCBiDS6ZrbT37poE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_focus_dark.9.png
+SHA1-Digest: 0B+XUrpD4mbTjR7KeXL0JMWud5Y=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-uk/strings.xml
+SHA1-Digest: VcdkOcsEidfV9fQ+Hm0yLdbgWPk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values/maps_attrs.xml
+SHA1-Digest: iCtJYBQa0MNO5L1I97D9MWBRdKA=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values/colors.xml
+SHA1-Digest: ERaNcJENCWnXs0ui+GFI7y76Acg=
+
+Name: lib/armeabi-v7a/libysshared.so
+SHA1-Digest: TB891nh0tUUz+nsrHzpoSik8nMA=
+
+Name: res/raw/startga.html
+SHA1-Digest: C9K086/ZOxGN7QeNDBhRVKerLN4=
+
+Name: res/drawable-mdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: AT9w5rSAMWW0uoROEE4O/DyXQj4=
+
+Name: res/drawable-hdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: BPO7rZUizcNQMnWeRsW2OCnWgH4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_disabled_focus_light.9.png
+SHA1-Digest: 3Qb3Dqr5JAgwbEAW6M7aOf3umBE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-pt-rPT/strings.xml
+SHA1-Digest: RHNxQ3Pps12KmRfiM7oI0uqD6W4=
+
+Name: resources.arsc
+SHA1-Digest: BoZGIfHXJP3RKCSFY/+YK5JaWVc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-hy-rAM/strings.xml
+SHA1-Digest: 0E/lP62k+mGUggcj06dn/3kQLUY=
+
+Name: res/drawable-hdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: Wx/93xRl4fEGrkADqVPH6ShswfU=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: eAdVXtk/TEzSgB4P3wNlpGbfp5g=
+
+Name: AndroidManifest.xml
+SHA1-Digest: u/ovIHzjyZGdKSnSUy7lNXtqT0E=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/ic_plusone_medium_o
+ ff_client.png
+SHA1-Digest: QLDussHJJ9tfaRh8oJfd78DzHP4=
+
+Name: res/drawable-xxhdpi/icon.png
+SHA1-Digest: jSphURnSmfiGAe0Q9XrLWGAS5E0=
+
+Name: res/color/common_signin_btn_text_light.xml
+SHA1-Digest: eAfgBs0hEAYvSYpmTMWpYxApgjU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_pressed_dark.9.png
+SHA1-Digest: hX39VBAnBn0OOqTAATJpYzWWli8=
+
+Name: res/drawable-mdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: 7vLApczB6mEex3xCchwoPVizP8w=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.Andro
+ idIAB/catalog.xml
+SHA1-Digest: t//3iREYm6pxXEc6klbvdr0yBug=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-cs/strings.xml
+SHA1-Digest: 6RKvuIK+0E7I7YgUKffTBWSTIQU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-pt-rBR/strings.xml
+SHA1-Digest: ETO+u5uAh8PQx95WXQlxBmuHCcY=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.EasyP
+ ush/META-INF/ANE/extension.xml
+SHA1-Digest: /1OMFMoMqdQV1370lKkwgGrvGJ4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-fr-rCA/strings.xml
+SHA1-Digest: V2954M6GJwyuDx0hilWl7R50XX4=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.KeyboardSize/cata
+ log.xml
+SHA1-Digest: BVk+bAM9fl7wqxDEMkrQ/l0kHm0=
+
+Name: res/raw/adobelogo.gif
+SHA1-Digest: cp6EzjLDVdzLOD69uttcA3OnzH8=
+
+Name: res/drawable/common_signin_btn_icon_light.xml
+SHA1-Digest: 454s9gFbp0njbQMvDy/aKFxSLDI=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: ZDogSdlgVekmFIAbKguvig7+XGg=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.Andro
+ idIAB/META-INF/ANE/extension.xml
+SHA1-Digest: 68mOVka9GfCAqjFWGnclELj9L68=
+
+Name: assets/icons/mc/icon72.png
+SHA1-Digest: AyIFWc7rgcukbVJECp57ORaYdmE=
+
+Name: assets/META-INF/AIR/extensions/com.mrtigra.ane.accounts/catalog.
+ xml
+SHA1-Digest: tUeah42dV9om/KpIM77hCIqfpPA=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-es/strings.xml
+SHA1-Digest: l7nxX7C3ML1YkEUW0C3RnSyxTYE=
+
+Name: assets/META-INF/AIR/extensions/com.mrtigra.ane.accounts/library.
+ swf
+SHA1-Digest: tCxLPnnHyL3KDvnjiLDn/7NW4Y4=
+
+Name: classes.dex
+SHA1-Digest: 6rLHmn3Bsi3nr//BPj49GQkYm+c=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-th/strings.xml
+SHA1-Digest: wFYpKtfU6Tu26nNjxE3REKhhWpE=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: f0EJjdbMj9zLfOj/d3UbE5N6BjA=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.AirNetworkInfo/li
+ brary.swf
+SHA1-Digest: zsIODJuNV29zP8g1C0uLUDtbUxQ=
+
+Name: res/drawable-hdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: /w/b5Ahd692RhVH4wOIahCMTR9s=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.MobileAppTracker/ME
+ TA-INF/ANE/Android-ARM/library.swf
+SHA1-Digest: d/y5PSyDhd46aMK1bglzXLO906Y=
+
+Name: assets/META-INF/AIR/extensions/eu.alebianco.air.extensions.analy
+ tics.NativeGATracker/META-INF/ANE/extension.xml
+SHA1-Digest: smTjE9zNintqPXYl8SwgV6Uqjtc=
+
+Name: res/drawable/common_signin_btn_text_dark.xml
+SHA1-Digest: 2AZAc63yGXbiTy3Q6YdGQvlssoM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_focus_light.9.png
+SHA1-Digest: MLIxcK6DfSph+hi+Q/HWXFY55uY=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.ane.AirDeviceId/l
+ ibrary.swf
+SHA1-Digest: Z4qqXbGAim0p63IqP3q9kP/relg=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_normal_dark.9.png
+SHA1-Digest: +4I0Q1BGydjvPdudgQ9zI39F3A4=
+
+Name: res/layout/expandable_chooser_row.xml
+SHA1-Digest: ulScJ4Oc9vl6djMK4RZwXQjHsxI=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-vi/strings.xml
+SHA1-Digest: BgFQfGw9LoG/oopC1DW0OyNqMtw=
+
+Name: res/drawable-hdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: VBdIt82ioiZO0Qmr7/J+8sPnop8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/ic_plusone_standard
+ _off_client.png
+SHA1-Digest: DDk4/fP3anlEfygKXp2/rADTzlQ=
+
+Name: res/layout/ssl_certificate_warning.xml
+SHA1-Digest: rjqJdgZfkBr5u8gSaU8tQNS7IQ4=
+
+Name: res/drawable-mdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: xWYT0qzRVNaGybBaBeMKbeGgkgE=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: UbXqMwM30HBljuHn+la04UPzB1Y=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/ic_plusone_small_
+ off_client.png
+SHA1-Digest: wRFIG0DU5XuJuIDSdO5Zn0T45Cg=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_focus_dark.9.png
+SHA1-Digest: +vaVwLjf12QiZYjAr74Cz11CmL8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/catalog.xml
+SHA1-Digest: D//EXejdUarYnr5eKQMZLkhtiJE=
+
+Name: res/drawable-mdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: AD2aFw6TcqHuDE1AdYky7h+et9s=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: vgTn+pEQhSLa5buaCqjDd3w3UWU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_normal_dark.9.png
+SHA1-Digest: IIEQTOwNCc3FEgRCDkiyIG+rZGk=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: rk4+RrLhcP6lThhrsLhux6sOaW0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values/version.xml
+SHA1-Digest: Ke4mHh+Ylw9nLVOCfKVHNaiQbjU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-pt/strings.xml
+SHA1-Digest: ETO+u5uAh8PQx95WXQlxBmuHCcY=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.EasyP
+ ush/META-INF/ANE/Android-ARM/library.swf
+SHA1-Digest: bRY/OeWvh3xNPTOF5SdFT7keOHI=
+
+Name: res/raw/debuginfo
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_pressed_dark.9.png
+SHA1-Digest: 35blka94+H90gm/k0uW+cNl6G78=
+
+Name: res/drawable-ldpi/icon.png
+SHA1-Digest: phhFIB3lciwN3pZ+yK43WwNyLSY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_focus_light.9.png
+SHA1-Digest: JaXq/ok4qHz3vYCm/3x4kJWHbmY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-zh-rTW/strings.xml
+SHA1-Digest: e5M3lQk93iOUubGr1ZDL+W4N1o0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-in/strings.xml
+SHA1-Digest: r30yeKWhHn8Mk5sQlJx4R5E5gYg=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: QvCsDHmHTCeFtKK23z0HRetpRJI=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: HlSxw8q2TxVN28UussUGRFFbn8k=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_disabled_focus_light.9.png
+SHA1-Digest: uxYSZM2IQVNIL6vKdHiiYaWTmC0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-sl/strings.xml
+SHA1-Digest: 79o/Y0VR3jwDL3NH+oXqqPWq254=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-sk/strings.xml
+SHA1-Digest: +GcIzd4/liBFO2a+CcSPxVNg+1o=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_focus_light.9.png
+SHA1-Digest: BLOdWpqfrlpSXcSdDbw5yy4YVqY=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_disabled_focus_dark.9.png
+SHA1-Digest: pPdF56afV5m/I+9aFp8nXqyHm04=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_focus_light.9.png
+SHA1-Digest: W1gdxEyu2Fv7Z3yn408rkHPq4QA=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_normal_light.9.png
+SHA1-Digest: B6PkhhSp/av/+c6ymYc6Be4r7EE=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_focus_light.
+ 9.png
+SHA1-Digest: HzOQHYhhJxxzbZqK40hTgOfRhlo=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: UsY+c7jSRS1f1aEh0HgE8187rLI=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-sv/strings.xml
+SHA1-Digest: 79aYwffhz3MnwhNvoCeen0XZCHo=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: 1Hnpvj2UzKDvPZv175SFBfp0Gn8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.MobileAppTracker/ca
+ talog.xml
+SHA1-Digest: ir/QQEtlazBXt0fJjLVe1FjbYpc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_i
+ con_disabled_dark.9.png
+SHA1-Digest: dneJL/KvvpQbWri3U2qKm4J3xoA=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.Andro
+ idIAB/library.swf
+SHA1-Digest: at4b1is32NtvcaED5JisDubfa0o=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/ic_plusone_small_o
+ ff_client.png
+SHA1-Digest: wnfa3qGDZVZtPel3M6xZUkJ24AE=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-it/strings.xml
+SHA1-Digest: lLhWXC9I9LDuYXXH4kQbEzoZTso=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-bg/strings.xml
+SHA1-Digest: USfu9j18hS6hzTNJxf/7k68jHMQ=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.ane.AirDeviceId/M
+ ETA-INF/ANE/Android-ARM/library.swf
+SHA1-Digest: Z4qqXbGAim0p63IqP3q9kP/relg=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_focus_dark.9.
+ png
+SHA1-Digest: /ps9lLPOdDdwDt2YyGRRyGkRCMw=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-mdpi/common_signin_btn_t
+ ext_pressed_dark.9.png
+SHA1-Digest: ihDR97Yl/DUkuAsv/N5Xp/f0u1c=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.Andro
+ idIAB/docs/com.milkmangames.nativeextensions.android.xml
+SHA1-Digest: 2fyg1NLep+op9C8NAEA2qSL/T0w=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_focus_light.9.png
+SHA1-Digest: 2bPvZHgdBuKdra+IgJCbmwfRl5s=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-tl/strings.xml
+SHA1-Digest: Je124CPVnUPGIQPLDOG0NeGHCuU=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: 1Hnpvj2UzKDvPZv175SFBfp0Gn8=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_focus_light.9
+ .png
+SHA1-Digest: /ps9lLPOdDdwDt2YyGRRyGkRCMw=
+
+Name: res/layout/main.xml
+SHA1-Digest: EjtDLUcWWcWYbOL8a/FFlrsD8nw=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: nvg7KMKsHZx5cXiXMrsOUZ1pQs8=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: IkOjI29UDeEmriO620NWQRYQBQM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-fr/strings.xml
+SHA1-Digest: i4jDiCMILFtP4XxtLLTLNZC4HaM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-nl/strings.xml
+SHA1-Digest: aIiomJwWnQgMKUIiwOR0E0g2x/c=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: dAIabshO7sf8DA0quqZILhJ5V4A=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ka-rGE/strings.xml
+SHA1-Digest: Y8gkwM+jU7pioWW4i2aqZ9mqs18=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: 3McbND4RRGV4vpt6LNxDafkdK4A=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-be/strings.xml
+SHA1-Digest: rk/XBoy1JphScirriMnjbdlZ3wc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services.jar
+SHA1-Digest: dnbAyyMO+mrEHEeGfTcu1ZEwKdQ=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_normal_dark.9.png
+SHA1-Digest: atAcViInU3h9sTNQ3LNomyDeOBg=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: w/L+nKDDWadDlwiDybC+JmpbqaI=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_disabled_focus_light.9.png
+SHA1-Digest: pPdF56afV5m/I+9aFp8nXqyHm04=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: 2Zfa+F80lrkHKDHQCM2OErZr3Cg=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_focus_light.9.
+ png
+SHA1-Digest: YmWnuLFTsxsuwRBtvQiQ6Y6KnsI=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.ane.AirDeviceId/M
+ ETA-INF/ANE/extension.xml
+SHA1-Digest: jxAqpITRPyx3wYHz4vL1cVoNAkI=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/ic_plusone_medium_
+ off_client.png
+SHA1-Digest: yqIMX0jTbgAV2ixlWJrtnh6BI/s=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_focus_light.9.
+ png
+SHA1-Digest: 0ky7hJW6fNsa6m2tmjhllqHXHfg=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _text_focus_light.9.png
+SHA1-Digest: JQY6aF+954IihAvEaD7VZfJIdmE=
+
+Name: res/drawable-xhdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: pxNZ8SkEfPjyfAiSKNlW4SZk60Q=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_disabled_focus_dark.9.png
+SHA1-Digest: gJh+u557DT1JiSzDrPfimnZBVwU=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_disabled_dark.9.png
+SHA1-Digest: nQwXg4pRqSL9rbAM1nFbky7gQ+g=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ms-rMY/strings.xml
+SHA1-Digest: OCFNWA5q2ZU42cIN45ZFmeKo05w=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: VuHJWuT/6iilvSab3F78/jbS8VQ=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: re+zLFhPUMSpBod/+8AnbiOF95E=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_focus_light.9.
+ png
+SHA1-Digest: IXqmYG4624bef7DnPxFG+Uwx1ak=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-hdpi/common_signin_btn_t
+ ext_disabled_light.9.png
+SHA1-Digest: JifSXGfFbvkdyHI11+pBw7KpSl8=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_disabled_focus_light.9.png
+SHA1-Digest: hp0bUEuRPx1AeyWxqsvV5oIIrns=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-en-rGB/strings.xml
+SHA1-Digest: BqCLdg+/1M39rHn7SdvF905BRvI=
+
+Name: res/layout/multiple_file_selection_panel.xml
+SHA1-Digest: Tio5oec5Bwdqiwlt7ScWluIzjv4=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ text_pressed_dark.9.png
+SHA1-Digest: aPJlCzCbj8fFPdu2JxVUZO4eSyo=
+
+Name: res/drawable-xhdpi/icon.png
+SHA1-Digest: jSphURnSmfiGAe0Q9XrLWGAS5E0=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: vo5IER5aYP04fs9WVhNf8ZG8h6g=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: 0ky7hJW6fNsa6m2tmjhllqHXHfg=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xxhdpi/common_signin_btn
+ _icon_pressed_dark.9.png
+SHA1-Digest: aZ9QiqqQ9KALsAyu4rdzybMX1XQ=
+
+Name: assets/META-INF/AIR/extensions/com.freshplanet.AirNetworkInfo/ca
+ talog.xml
+SHA1-Digest: R51OVKo+c3cQdOwCqxHDleaDZWI=
+
+Name: res/drawable-hdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: CdS2JYcO2aYMRPs8uE6z0+hK3SA=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.EasyP
+ ush/docs/com.milkmangames.nativeextensions.events.xml
+SHA1-Digest: 3xo0gZHHPLmZd7RK9YvhyVBqsfo=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_disabled_light.9.png
+SHA1-Digest: nQwXg4pRqSL9rbAM1nFbky7gQ+g=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: FkxxTiMZkZMXGXmeMfd02TtKL64=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_focus_dark.9
+ .png
+SHA1-Digest: HzOQHYhhJxxzbZqK40hTgOfRhlo=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/color/common_signin_btn_text_ligh
+ t.xml
+SHA1-Digest: weX80oKZhoY/ZHJ0qoFQtdKSrqI=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.EasyP
+ ush/catalog.xml
+SHA1-Digest: WSJ6RQLc2r2YlxTEdKVAAp9qKpo=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-ko/strings.xml
+SHA1-Digest: CZ5ozU0IPbEFG1svpjO4LL5+MWM=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/color/common_signin_btn_text_dark
+ .xml
+SHA1-Digest: N0AdlHcGSxZuo0P8AEre8uknwYw=
+
+Name: assets/META-INF/AIR/extensions/com.milkmangames.extensions.EasyP
+ ush/library.swf
+SHA1-Digest: bRY/OeWvh3xNPTOF5SdFT7keOHI=
+
+Name: assets/icons/mc/icon48.png
+SHA1-Digest: Noqt6SYTZKVgbouoJiX7s9YAkek=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-pl/strings.xml
+SHA1-Digest: OGt9aTjQHq9/f5T05hm5CyBtIn0=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.MobileAppTracker/li
+ brary.swf
+SHA1-Digest: d/y5PSyDhd46aMK1bglzXLO906Y=
+
+Name: assets/META-INF/AIR/extensions/eu.alebianco.air.extensions.analy
+ tics.NativeGATracker/catalog.xml
+SHA1-Digest: Fo2hs2F2H19KNRVqDgVJU+/e1iQ=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-hi/strings.xml
+SHA1-Digest: 9+VXsVhjiX9ePwxiiC/6jP6eeXc=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/values-da/strings.xml
+SHA1-Digest: mL8gGqermjeerhdR8ncNPrlssOo=
+
+Name: assets/META-INF/AIR/extensions/com.hasoffers.GAID/META-INF/ANE/A
+ ndroid-ARM/google-play-services-res/drawable-xhdpi/common_signin_btn_
+ icon_pressed_dark.9.png
+SHA1-Digest: AZj9E7keEU7HJuqs3hew+mpUEp0=
+

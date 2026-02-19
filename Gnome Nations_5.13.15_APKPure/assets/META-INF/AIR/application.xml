@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application xmlns="http://ns.adobe.com/air/application/15.0">
+  <id>com.mrtigra.gnomenations</id>
+  <filename>com.mrtigra.gnomenations</filename>
+  <name>
+    <text xml:lang="en">Gnome Nations</text>
+    <text xml:lang="ru">Гномоград</text>
+  </name>
+  <versionNumber>5.13.15</versionNumber>
+  <initialWindow>
+    <content>MCLoader.swf</content>
+    <renderMode>direct</renderMode>
+    <softKeyboardBehavior>none</softKeyboardBehavior>
+    <autoOrients>false</autoOrients>
+    <fullScreen>true</fullScreen>
+    <visible>true</visible>
+    <aspectRatio>landscape</aspectRatio>
+  </initialWindow>
+  <icon>
+    <image36x36>/icons/mc/icon36.png</image36x36>
+    <image48x48>/icons/mc/icon48.png</image48x48>
+    <image72x72>/icons/mc/icon72.png</image72x72>
+    <image96x96>/icons/mc/icon96.png</image96x96>
+  </icon>
+  <android>
+    <manifestAdditions><![CDATA[<manifest android:installLocation="auto">
+									
+				<uses-sdk android:minSdkVersion="9" android:targetSdkVersion="17" />
+				
+			    <uses-permission android:name="android.permission.INTERNET"/>
+			    <uses-permission android:name="com.android.vending.BILLING" />
+			    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+			    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+				<uses-permission android:name="android.permission.WAKE_LOCK"/>
+				<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+            	<uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+            	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+
+                <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+                <uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="true"/>
+
+                <permission android:name="air.com.mrtigra.gnomenations.permission.C2D_MESSAGE" android:protectionLevel="signature" />
+
+				<uses-permission android:name="air.com.mrtigra.gnomenations.permission.C2D_MESSAGE" />
+				<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+                
+                <application android:enabled="true" android:hardwareAccelerated="false" android:largeHeap="true" android:screenOrientation="landscape">
+                	<meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
+
+                    <activity android:excludeFromRecents="false" android:launchMode="singleTop">
+                        <intent-filter>
+                            <action android:name="android.intent.action.MAIN"/>
+                            <category android:name="android.intent.category.LAUNCHER"/>
+                        </intent-filter>
+                        <intent-filter>
+                            <action android:name="android.intent.action.VIEW"/>
+                            <category android:name="android.intent.category.BROWSABLE"/>
+                            <category android:name="android.intent.category.DEFAULT"/>
+                            <data android:scheme="fb516730361674319"/>
+                        </intent-filter>
+                    </activity>
+
+                    <activity android:name="com.milkmangames.extensions.android.PurchaseWrapActivity"
+							android:configChanges="keyboardHidden|orientation|screenSize"/>
+
+					<service android:name="com.google.analytics.tracking.android.CampaignTrackingService"/>
+
+                    <receiver android:name="com.google.analytics.tracking.android.CampaignTrackingReceiver" android:exported="true">
+                      <intent-filter>
+                        <action android:name="com.android.vending.INSTALL_REFERRER" />
+                      </intent-filter>
+                    </receiver>
+
+                    <receiver android:name="com.mobileapptracker.Tracker" android:exported="true">
+                        <intent-filter>
+                            <action android:name="com.android.vending.INSTALL_REFERRER" />
+                        </intent-filter>
+                    </receiver>
+
+                    <action android:name="com.android.vending.billing.IN_APP_NOTIFY"/>
+                    <action android:name="com.android.vending.billing.RESPONSE_CODE"/>
+                    <action android:name="com.android.vending.billing.PURCHASE_STATE_CHANGED"/>
+
+					<meta-data android:name="com.urbanairship.autopilot" android:value="com.milkmangames.extensions.android.push.PushAutopilot" />
+					<activity android:name="air.com.mrtigra.gnomenations.PushPreferencesActivity" />
+					<activity android:name="air.com.mrtigra.gnomenations.LocationActivity" />
+
+					<receiver android:name="com.urbanairship.CoreReceiver" />
+
+					<receiver android:name="com.urbanairship.push.GCMPushReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+						<intent-filter>
+							<action android:name="com.google.android.c2dm.intent.RECEIVE" />
+							<action android:name="com.google.android.c2dm.intent.REGISTRATION" />
+							<category android:name="air.com.mrtigra.gnomenations" />
+						</intent-filter>
+
+						<intent-filter>
+						      <action android:name="android.intent.action.PACKAGE_REPLACED" />
+						      <data android:scheme="package"/>
+						</intent-filter>
+					</receiver>
+
+					<service android:name="com.urbanairship.push.PushService" android:label="Push Notification Service"/>
+					<service android:name="com.urbanairship.analytics.EventService" android:label="Event Service"/>
+
+					<provider android:name="com.urbanairship.UrbanAirshipProvider" android:authorities="air.com.mrtigra.gnomenations.urbanairship.provider" android:exported="false" android:multiprocess="true" />
+					<receiver android:name="air.com.mrtigra.gnomenations.IntentReceiver" />
+					<receiver android:name="com.milkmangames.extensions.android.push.MmgPushReceiver" />
+					
+				</application>
+
+				<supports-screens android:smallScreens="false"
+							  android:normalScreens="true"
+							  android:largeScreens="true"
+							  android:xlargeScreens="true"
+							  android:anyDensity="true"/>
+			</manifest>]]></manifestAdditions>
+  </android>
+  <extensions>
+    <extensionID>com.mrtigra.ane.accounts</extensionID>
+    <extensionID>com.milkmangames.extensions.AndroidIAB</extensionID>
+    <extensionID>com.freshplanet.KeyboardSize</extensionID>
+    <extensionID>eu.alebianco.air.extensions.analytics.NativeGATracker</extensionID>
+    <extensionID>com.freshplanet.ane.AirDeviceId</extensionID>
+    <extensionID>com.freshplanet.AirNetworkInfo</extensionID>
+    <extensionID>com.milkmangames.extensions.EasyPush</extensionID>
+    <extensionID>com.hasoffers.MobileAppTracker</extensionID>
+    <extensionID>com.hasoffers.GAID</extensionID>
+  </extensions>
+</application>
+

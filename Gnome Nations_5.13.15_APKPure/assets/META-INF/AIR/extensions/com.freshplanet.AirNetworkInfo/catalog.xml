@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<swc xmlns="http://www.adobe.com/flash/swccatalog/9">
+    <versions>
+        <swc version="1.2"/>
+        <compiler name="ActionScript Compiler" version="2.0.0" build="354071"/>
+    </versions>
+    <features>
+        <feature-script-deps/>
+    </features>
+    <libraries>
+        <library path="library.swf">
+            <script name="com/freshplanet/nativeExtensions/AirNetworkInfo" mod="1382664328000">
+                <def id="com.freshplanet.nativeExtensions:AirNetworkInfo"/>
+                <dep id="Array" type="e"/>
+                <dep id="Boolean" type="s"/>
+                <dep id="Function" type="s"/>
+                <dep id="__AS3__.vec:Vector" type="e"/>
+                <dep id="com.freshplanet.nativeExtensions:NativeNetworkInterface" type="e"/>
+                <dep id="flash.events:Event" type="e"/>
+                <dep id="flash.events:EventDispatcher" type="i"/>
+                <dep id="flash.events:StatusEvent" type="s"/>
+                <dep id="flash.external:ExtensionContext" type="s"/>
+                <dep id="flash.net:NetworkInfo" type="e"/>
+                <dep id="flash.net:NetworkInterface" type="e"/>
+                <dep id="flash.system:Capabilities" type="e"/>
+                <dep id="int" type="e"/>
+                <dep id="trace" type="e"/>
+                <dep id="uint" type="e"/>
+            </script>
+            <script name="com/freshplanet/nativeExtensions/NativeNetworkInterface" mod="1382648592000">
+                <def id="com.freshplanet.nativeExtensions:NativeNetworkInterface"/>
+                <dep id="Array" type="s"/>
+                <dep id="Boolean" type="s"/>
+                <dep id="Object" type="i"/>
+                <dep id="String" type="s"/>
+                <dep id="int" type="s"/>
+            </script>
+            <digests>
+                <digest type="SHA-256" signed="false" value="6b0d10395371f1c7b9a7d6931e28b59412293d730ede48973e1b45f17b49425a"/>
+            </digests>
+        </library>
+    </libraries>
+</swc>

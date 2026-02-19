@@ -1,0 +1,23 @@
+<extension xmlns="http://ns.adobe.com/air/extension/4.0">
+  <id>com.mrtigra.ane.accounts</id>
+  <versionNumber>1.0.1</versionNumber>
+  <platforms>
+	<platform name="Android-ARM">
+      <applicationDeployment>
+        <nativeLibrary>AccountsExtensions.jar</nativeLibrary>
+        <initializer>com.mrtigra.ane.accounts.AccountExtensions</initializer>
+        <finalizer>com.mrtigra.ane.accounts.AccountExtensions</finalizer>
+      </applicationDeployment>
+    </platform>
+    <!--<platform name="iPhone-ARM">
+        <applicationDeployment>
+            <nativeLibrary>libaccounts.a</nativeLibrary>
+            <initializer>AccountExtensionsInitializer</initializer> 
+            <finalizer>AccountExtensionsFinalizer</finalizer>
+        </applicationDeployment>
+    </platform>-->
+    <platform name="default">
+    	<applicationDeployment/> 
+    </platform>
+  </platforms>
+</extension>
